@@ -1,2 +1,3 @@
 timestamp,engine,precision,batch,power,frames,warmup,mean_ms,p50_ms,p95_ms,p99_ms,min_ms,max_ms,fps
 2026-11-03T14:57:35,models/resnet18_fp32.engine,fp32,1,MODE_20W_6CORE,3000,100,5.16248,5.1549,5.23583,5.31135,5.09218,5.77772,193.691
+2026-11-15T21:34:15,models/resnet18_fp32_own.engine,fp32,1,MODE_20W_6CORE,3000,100,5.19101,5.17627,5.30434,5.42162,5.10462,8.17484,192.623
